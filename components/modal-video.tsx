@@ -6,11 +6,17 @@ import Image from "next/image";
 import SecondaryIllustration from "@/public/images/secondary-illustration.svg";
 import MyImage from "@/public/images/header-image.png";
 
-interface ModalVideoProps {
-  //thumb?: StaticImageData;
+import { StaticImageData } from "next/image";
+
+export type ModalVideoProps = {
+  thumb: StaticImageData;
+  thumbWidth: number;
+  thumbHeight: number;
+  thumbAlt: string;
   video: string;
-  thumbAlt?: string;
-}
+  videoWidth: number;
+  videoHeight: number;
+};
 
 export default function ModalVideo({
   //thumb,
