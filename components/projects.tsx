@@ -16,6 +16,10 @@ import EcommerceTwo from "@/public/images/ecomm2.png";
 import EcommerceThree from "@/public/images/ecomm4.png";
 import FinWalletApp from "@/public/images/finwallet1.png";
 import FinWalletTwo from "@/public/images/finwallet2.png";
+import FinWalletThree from "@/public/images/finwallet3.png";
+import FinWalletFour from "@/public/images/finwallet4.png";
+import FinWalletFive from "@/public/images/finwallet5.png";
+import FinWalletSix from "@/public/images/finwallet6.png";
 import JobBoard from "@/public/images/jobboard1.png";
 import JobBoardTwo from "@/public/images/jobboard2.png";
 import ToDoApp from "@/public/images/todoapp.png";
@@ -40,7 +44,7 @@ const projects = [
       "A property rental website where users can browse, search and manage property listings.",
     link: "#",
     categories: [0, 1],
-    tags: ["Next.js", "Firebase", "Tailwind"],
+    tags: ["Next.js", "MongoDB", "Tailwind"],
     status: "Live",
   },
   {
@@ -51,18 +55,25 @@ const projects = [
       "A modern e-commerce mobile application with a sleek design and intuitive user experience.",
     link: "#",
     categories: [0, 2],
-    tags: ["React Native", "Redux", "API"],
+    tags: ["React Native", "Redux", "API", "MongoDB"],
     status: "Featured",
   },
   {
     img: FinWalletApp,
-    images: [FinWalletApp, FinWalletTwo],
+    images: [
+      FinWalletApp,
+      FinWalletTwo,
+      FinWalletThree,
+      FinWalletFour,
+      FinWalletFive,
+      FinWalletSix,
+    ],
     name: "FinWallet App",
     description:
       "A personal finance management mobile app with budgeting, expense tracking, and investment insights.",
     link: "#",
     categories: [0, 2],
-    tags: ["Flutter", "Firebase", "Charts"],
+    tags: ["React Native", "MongoDB"],
     status: "Live",
   },
   {
@@ -410,7 +421,7 @@ function ProjectLightbox({
                   width={600}
                   height={500}
                   alt={`${project.name} - Image ${currentImageIndex + 1}`}
-                  className="w-full h-full object-cover transition-transform duration-300"
+                  className="w-full h-full object-contain bg-black"
                 />
 
                 {/* Status Badge */}
@@ -486,7 +497,6 @@ function ProjectLightbox({
                 )}
               </div>
 
-              {/* Thumbnail Strip */}
               {project.images.length > 1 && (
                 <div className="flex gap-2 overflow-x-auto pb-2">
                   {project.images.map((img, index) => (

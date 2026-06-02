@@ -93,6 +93,16 @@ export default function Footer() {
               <li className="hover:text-indigo-400 transition">
                 Property Pulse
               </li>
+              <li className="hover:text-indigo-400 transition">
+                FinWallet App
+              </li>
+              <li className="hover:text-indigo-400 transition">
+                E-commerce App
+              </li>
+              <li className="hover:text-indigo-400 transition">Todo App</li>
+              <li className="hover:text-indigo-400 transition">
+                Job Tracker App
+              </li>
               <li className="hover:text-indigo-400 transition"></li>
             </ul>
           </div>

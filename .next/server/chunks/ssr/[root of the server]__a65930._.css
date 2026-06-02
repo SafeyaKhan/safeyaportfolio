@@ -1323,6 +1323,10 @@
     fill: var(--color-indigo-500);
   }
 
+  .object-contain {
+    object-fit: contain;
+  }
+
   .object-cover {
     object-fit: cover;
   }
